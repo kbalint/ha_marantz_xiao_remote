@@ -1,0 +1,301 @@
+[
+  {
+    "key": "POWER_ON",
+    "name": "System ON",
+    "x": 42,
+    "y": 123,
+    "entity": "remote_0"
+  },
+  {
+    "key": "POWER_OFF",
+    "name": "System OFF",
+    "x": 72,
+    "y": 123,
+    "entity": "remote_1"
+  },
+  {
+    "key": "SOURCE_ON-OFF",
+    "name": "Source ON/OFF",
+    "x": 101,
+    "y": 123,
+    "entity": "remote_2"
+  },
+  {
+    "key": "AMP",
+    "name": "AMP",
+    "x": 130,
+    "y": 123
+  },
+  {
+    "key": "PHONO",
+    "name": "PHONO",
+    "x": 42,
+    "y": 151,
+    "entity": "remote_4"
+  },
+  {
+    "key": "CD",
+    "name": "CD",
+    "x": 72,
+    "y": 151,
+    "entity": "remote_5"
+  },
+  {
+    "key": "TUNER",
+    "name": "TUNER",
+    "x": 101,
+    "y": 151,
+    "entity": "remote_6"
+  },
+  {
+    "key": "CD-R",
+    "name": "CD-R",
+    "x": 130,
+    "y": 151,
+    "entity": "remote_7"
+  },
+  {
+    "key": "AUX-1",
+    "name": "AUX 1",
+    "x": 42,
+    "y": 178,
+    "entity": "remote_8"
+  },
+  {
+    "key": "AUX-2",
+    "name": "AUX 2",
+    "x": 72,
+    "y": 178,
+    "entity": "remote_9"
+  },
+  {
+    "key": "TAPE",
+    "name": "TAPE",
+    "x": 101,
+    "y": 178,
+    "entity": "remote_10"
+  },
+  {
+    "key": "MD",
+    "name": "MD",
+    "x": 130,
+    "y": 178
+  },
+  {
+    "key": "1",
+    "name": "1",
+    "x": 42,
+    "y": 206,
+    "entity": "remote_12"
+  },
+  {
+    "key": "2",
+    "name": "2",
+    "x": 72,
+    "y": 206,
+    "entity": "remote_13"
+  },
+  {
+    "key": "3",
+    "name": "3",
+    "x": 101,
+    "y": 206,
+    "entity": "remote_14"
+  },
+  {
+    "key": "A_FP",
+    "name": "A · F/P",
+    "x": 130,
+    "y": 206
+  },
+  {
+    "key": "4",
+    "name": "4",
+    "x": 42,
+    "y": 234,
+    "entity": "remote_16"
+  },
+  {
+    "key": "5",
+    "name": "5",
+    "x": 72,
+    "y": 234,
+    "entity": "remote_17"
+  },
+  {
+    "key": "6",
+    "name": "6",
+    "x": 101,
+    "y": 234,
+    "entity": "remote_18"
+  },
+  {
+    "key": "B",
+    "name": "B · –/––",
+    "x": 130,
+    "y": 234
+  },
+  {
+    "key": "7",
+    "name": "7",
+    "x": 42,
+    "y": 262,
+    "entity": "remote_20"
+  },
+  {
+    "key": "8",
+    "name": "8",
+    "x": 72,
+    "y": 262,
+    "entity": "remote_21"
+  },
+  {
+    "key": "9",
+    "name": "9",
+    "x": 101,
+    "y": 262,
+    "entity": "remote_22"
+  },
+  {
+    "key": "MODE",
+    "name": "MODE",
+    "x": 130,
+    "y": 262
+  },
+  {
+    "key": "MINUS",
+    "name": "−",
+    "x": 42,
+    "y": 289,
+    "entity": "remote_24"
+  },
+  {
+    "key": "0",
+    "name": "0",
+    "x": 72,
+    "y": 289,
+    "entity": "remote_25"
+  },
+  {
+    "key": "PLUS",
+    "name": "+",
+    "x": 101,
+    "y": 289,
+    "entity": "remote_26"
+  },
+  {
+    "key": "MEMO",
+    "name": "MEMO",
+    "x": 130,
+    "y": 289,
+    "entity": "remote_27"
+  },
+  {
+    "key": "SCROLL",
+    "name": "SCROLL",
+    "x": 42,
+    "y": 317,
+    "entity": "remote_28"
+  },
+  {
+    "key": "CANCEL",
+    "name": "CANCEL",
+    "x": 72,
+    "y": 317,
+    "entity": "remote_29"
+  },
+  {
+    "key": "TEXT",
+    "name": "TEXT",
+    "x": 101,
+    "y": 317,
+    "entity": "remote_30"
+  },
+  {
+    "key": "TIME",
+    "name": "TIME",
+    "x": 130,
+    "y": 317,
+    "entity": "remote_31"
+  },
+  {
+    "key": "FAST_BCKPLAY",
+    "name": "Gyors visszajátszás",
+    "x": 42,
+    "y": 345
+  },
+  {
+    "key": "PLAY",
+    "name": "Lejátszás",
+    "x": 72,
+    "y": 345,
+    "entity": "remote_33"
+  },
+  {
+    "key": "FASTFWDPLAY",
+    "name": "Gyors lejátszás",
+    "x": 101,
+    "y": 345
+  },
+  {
+    "key": "MUTE",
+    "name": "Némítás",
+    "x": 130,
+    "y": 345,
+    "entity": "remote_35"
+  },
+  {
+    "key": "REW",
+    "name": "Vissza",
+    "x": 42,
+    "y": 374,
+    "entity": "remote_36"
+  },
+  {
+    "key": "STOP",
+    "name": "Stop",
+    "x": 72,
+    "y": 374
+  },
+  {
+    "key": "FF",
+    "name": "Előre",
+    "x": 101,
+    "y": 374,
+    "entity": "remote_38"
+  },
+  {
+    "key": "VOLUME_UP",
+    "name": "Hangerő fel",
+    "x": 130,
+    "y": 374,
+    "blocked": true
+  },
+  {
+    "key": "DIRECTION",
+    "name": "Irányváltás",
+    "x": 42,
+    "y": 401
+  },
+  {
+    "key": "PAUSE",
+    "name": "Szünet",
+    "x": 72,
+    "y": 401,
+    "entity": "remote_41"
+  },
+  {
+    "key": "OPEN_CLOSE",
+    "name": "Nyitás / zárás",
+    "x": 101,
+    "y": 401,
+    "entity": "remote_42"
+  },
+  {
+    "key": "VOLUME_DOWN",
+    "name": "Hangerő le",
+    "x": 130,
+    "y": 401,
+    "blocked": true
+  }
+]

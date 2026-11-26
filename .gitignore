@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.bin
+*.sqlite3
+secrets.yaml
+.esphome/

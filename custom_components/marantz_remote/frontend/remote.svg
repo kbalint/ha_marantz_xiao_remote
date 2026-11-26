@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 614" width="516" height="1842" role="img" aria-labelledby="title desc">
+<title id="title">Marantz RC8000PM</title><desc id="desc">A gyári távirányító 44 gombbal, aranyszínű feliratokkal és kékesszürke házzal.</desc>
+<defs>
+ <linearGradient id="case" x2="1" y2=".08" gradientUnits="objectBoundingBox"><stop stop-color="#151c22"/><stop offset=".035" stop-color="#46515a"/><stop offset=".09" stop-color="#38454e"/><stop offset=".23" stop-color="#313d49"/><stop offset=".60" stop-color="#313e4b"/><stop offset=".85" stop-color="#364756"/><stop offset=".965" stop-color="#42576c"/><stop offset="1" stop-color="#233342"/></linearGradient>
+ <linearGradient id="cap" x2=".45" y2="1"><stop stop-color="#11151a"/><stop offset=".45" stop-color="#1b222c"/><stop offset=".86" stop-color="#222933"/><stop offset="1" stop-color="#364656"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2=".35"><stop stop-color="#303b45"/><stop offset=".4" stop-color="#28313b"/><stop offset=".86" stop-color="#25323e"/><stop offset="1" stop-color="#354450"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2=".5"><stop stop-color="#c4b480"/><stop offset=".32" stop-color="#cfc090"/><stop offset=".72" stop-color="#b8aa7c"/><stop offset="1" stop-color="#aa9e75"/></linearGradient>
+ <linearGradient id="key" x2=".12" y2="1"><stop stop-color="#354250"/><stop offset=".25" stop-color="#2b3743"/><stop offset=".73" stop-color="#212b37"/><stop offset="1" stop-color="#161d25"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#c8b77f"/><stop offset=".5" stop-color="#dfcd98"/><stop offset="1" stop-color="#c7b785"/></linearGradient>
+ <g id="rubber"><rect x="-12.1" y="-6.1" width="24.2" height="12.2" rx="3.2" fill="#141a1e" stroke="#56606a" stroke-width=".35"/><rect x="-10.95" y="-5.15" width="21.9" height="10" rx="2.5" fill="url(#key)" stroke="#10161b" stroke-width=".6"/><path d="M-9.1 -3.9 Q-8.7 -4.35 -7.6 -4.35 H8.2" fill="none" stroke="#66717b" stroke-opacity=".55" stroke-width=".45"/></g>
+ <path id="tri" d="M-2.6 -2.35 L2.8 0 -2.6 2.35Z"/>
+</defs>
+<path d="M9 28Q8 11 25 8Q81 1 144 9Q160 10 161 27L163 573Q164 592 149 598Q114 610 87 611Q57 610 27 600Q12 595 12 577Z" fill="url(#case)" stroke="#171e24" stroke-width="1.4"/>
+<path d="M11 29Q10 14 24 11Q84 4 144 11Q158 13 159 28L160 72Q147 58 87 57Q29 57 12 73Z" fill="url(#cap)"/>
+<path d="M18 72Q26 62 86 61Q141 61 152 72L152 419Q151 427 138 429Q87 437 30 428Q20 427 19 420Z" fill="url(#panel)" stroke="#1c2831" stroke-width="1"/>
+<path d="M19 72Q36 61 86 61Q137 61 151 72M21 425Q80 438 144 427" fill="none" stroke="#60717c" stroke-opacity=".6" stroke-width=".6"/>
+<path d="M14.3 432L15.4 576Q15 592 30 597Q59 607 86 608" fill="none" stroke="#67727a" stroke-opacity=".65" stroke-width="1.1"/>
+<text x="86" y="87.4" text-anchor="middle" textLength="64" lengthAdjust="spacingAndGlyphs" font-family="Georgia,serif" font-weight="bold" font-size="10.4" letter-spacing=".8" fill="url(#gold)">marantz</text>
+<rect x="27" y="98.5" width="116" height="88.8" rx="3.3" fill="url(#metal)" stroke="#514c3a" stroke-width=".65"/>
+<path d="M27.3 131.9H142.7M27.3 160H142.7M85.7 99V131.9M114.8 99V131.9" stroke="#3e3c30" stroke-width=".65"/>
+<rect x="115.2" y="325.9" width="29.4" height="93.3" rx="1.3" fill="none" stroke="#c7b583" stroke-width="1"/>
+
+<g data-key="POWER_ON"><use href="#rubber" transform="translate(42 123)"/>
+<text x="42" y="115.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">ON</text>
+</g>
+<g data-key="POWER_OFF"><use href="#rubber" transform="translate(72 123)"/>
+<text x="72" y="115.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">OFF</text>
+</g>
+<g data-key="SOURCE_ON-OFF"><use href="#rubber" transform="translate(101 123)"/>
+<text x="101" y="115.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">ON/OFF</text>
+</g>
+<g data-key="AMP"><use href="#rubber" transform="translate(130 123)"/>
+<text x="130" y="115.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">AMP</text>
+</g>
+<g data-key="PHONO"><use href="#rubber" transform="translate(42 151)"/>
+<text x="42" y="143.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">PHONO</text>
+</g>
+<g data-key="CD"><use href="#rubber" transform="translate(72 151)"/>
+<text x="72" y="143.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">CD</text>
+</g>
+<g data-key="TUNER"><use href="#rubber" transform="translate(101 151)"/>
+<text x="101" y="143.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">TUNER</text>
+</g>
+<g data-key="CD-R"><use href="#rubber" transform="translate(130 151)"/>
+<text x="130" y="143.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">CD-R</text>
+</g>
+<g data-key="AUX-1"><use href="#rubber" transform="translate(42 178)"/>
+<text x="42" y="170.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">AUX1</text>
+</g>
+<g data-key="AUX-2"><use href="#rubber" transform="translate(72 178)"/>
+<text x="72" y="170.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">AUX2</text>
+</g>
+<g data-key="TAPE"><use href="#rubber" transform="translate(101 178)"/>
+<text x="101" y="170.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">TAPE</text>
+</g>
+<g data-key="MD"><use href="#rubber" transform="translate(130 178)"/>
+<text x="130" y="170.15" text-anchor="middle" fill="#272920" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">MD</text>
+</g>
+<g data-key="1"><use href="#rubber" transform="translate(42 206)"/>
+<text x="42" y="198.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">1</text>
+</g>
+<g data-key="2"><use href="#rubber" transform="translate(72 206)"/>
+<text x="72" y="198.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">2</text>
+</g>
+<g data-key="3"><use href="#rubber" transform="translate(101 206)"/>
+<text x="101" y="198.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">3</text>
+</g>
+<g data-key="A_FP"><use href="#rubber" transform="translate(130 206)"/>
+<text x="130" y="198.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">A, F/P</text>
+</g>
+<g data-key="4"><use href="#rubber" transform="translate(42 234)"/>
+<text x="42" y="226.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">4</text>
+</g>
+<g data-key="5"><use href="#rubber" transform="translate(72 234)"/>
+<text x="72" y="226.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">5</text>
+</g>
+<g data-key="6"><use href="#rubber" transform="translate(101 234)"/>
+<text x="101" y="226.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">6</text>
+</g>
+<g data-key="B"><use href="#rubber" transform="translate(130 234)"/>
+<text x="130" y="226.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">B, -/--</text>
+</g>
+<g data-key="7"><use href="#rubber" transform="translate(42 262)"/>
+<text x="42" y="254.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">7</text>
+</g>
+<g data-key="8"><use href="#rubber" transform="translate(72 262)"/>
+<text x="72" y="254.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">8</text>
+</g>
+<g data-key="9"><use href="#rubber" transform="translate(101 262)"/>
+<text x="101" y="254.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">9</text>
+</g>
+<g data-key="MODE"><use href="#rubber" transform="translate(130 262)"/>
+<text x="130" y="254.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">MODE</text>
+</g>
+<g data-key="MINUS"><use href="#rubber" transform="translate(42 289)"/>
+<text x="42" y="281.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">−</text>
+</g>
+<g data-key="0"><use href="#rubber" transform="translate(72 289)"/>
+<text x="72" y="281.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">0</text>
+</g>
+<g data-key="PLUS"><use href="#rubber" transform="translate(101 289)"/>
+<text x="101" y="281.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="7.3" font-weight="650">+</text>
+</g>
+<g data-key="MEMO"><use href="#rubber" transform="translate(130 289)"/>
+<text x="130" y="281.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">MEMO</text>
+</g>
+<g data-key="SCROLL"><use href="#rubber" transform="translate(42 317)"/>
+<text x="42" y="309.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650" textLength="25" lengthAdjust="spacingAndGlyphs">SCROLL</text>
+</g>
+<g data-key="CANCEL"><use href="#rubber" transform="translate(72 317)"/>
+<text x="72" y="309.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650" textLength="25" lengthAdjust="spacingAndGlyphs">CANCEL</text>
+</g>
+<g data-key="TEXT"><use href="#rubber" transform="translate(101 317)"/>
+<text x="101" y="309.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">TEXT</text>
+</g>
+<g data-key="TIME"><use href="#rubber" transform="translate(130 317)"/>
+<text x="130" y="309.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">TIME</text>
+</g>
+<g data-key="FAST_BCKPLAY"><use href="#rubber" transform="translate(42 345)"/>
+<g transform="translate(42 335)" fill="#daca98">
+<use href="#tri" transform="translate(-2.1 0) rotate(180)"/>
+<use href="#tri" transform="translate(2.2 0) rotate(180)"/>
+<rect x="-5.9" y="-2.4" width="1.35" height="4.8"/>
+</g>
+</g>
+<g data-key="PLAY"><use href="#rubber" transform="translate(72 345)"/>
+<g transform="translate(72 335)" fill="#daca98">
+<use href="#tri" transform="translate(0 0) rotate(0)"/>
+</g>
+</g>
+<g data-key="FASTFWDPLAY"><use href="#rubber" transform="translate(101 345)"/>
+<g transform="translate(101 335)" fill="#daca98">
+<use href="#tri" transform="translate(-2.2 0) rotate(0)"/>
+<use href="#tri" transform="translate(2.1 0) rotate(0)"/>
+<rect x="5" y="-2.4" width="1.35" height="4.8"/>
+</g>
+</g>
+<g data-key="MUTE"><use href="#rubber" transform="translate(130 345)"/>
+<text x="130" y="337.15" text-anchor="middle" fill="#dece9f" font-family="Arial,Helvetica,sans-serif" font-size="6.25" font-weight="650">MUTE</text>
+</g>
+<g data-key="REW"><use href="#rubber" transform="translate(42 374)"/>
+<g transform="translate(42 364)" fill="#daca98">
+<use href="#tri" transform="translate(-2.1 0) rotate(180)"/>
+<use href="#tri" transform="translate(2.2 0) rotate(180)"/>
+</g>
+</g>
+<g data-key="STOP"><use href="#rubber" transform="translate(72 374)"/>
+<g transform="translate(72 364)" fill="#daca98">
+<rect x="-2.45" y="-2.45" width="4.9" height="4.9"/>
+</g>
+</g>
+<g data-key="FF"><use href="#rubber" transform="translate(101 374)"/>
+<g transform="translate(101 364)" fill="#daca98">
+<use href="#tri" transform="translate(-2.2 0) rotate(0)"/>
+<use href="#tri" transform="translate(2.1 0) rotate(0)"/>
+</g>
+</g>
+<g data-key="VOLUME_UP"><use href="#rubber" transform="translate(130 374)"/>
+<g transform="translate(130 364)" fill="#daca98">
+<use href="#tri" transform="translate(0 0) rotate(-90)"/>
+</g>
+</g>
+<g data-key="DIRECTION"><use href="#rubber" transform="translate(42 401)"/>
+<g transform="translate(42 391)" fill="#daca98">
+<use href="#tri" transform="translate(-2.8 0) rotate(180)"/>
+<use href="#tri" transform="translate(2.8 0) rotate(0)"/>
+</g>
+</g>
+<g data-key="PAUSE"><use href="#rubber" transform="translate(72 401)"/>
+<g transform="translate(72 391)" fill="#daca98">
+<rect x="-2" y="-2.4" width="1.35" height="4.8"/>
+<rect x="0.65" y="-2.4" width="1.35" height="4.8"/>
+</g>
+</g>
+<g data-key="OPEN_CLOSE"><use href="#rubber" transform="translate(101 401)"/>
+<text x="101" y="385.9" text-anchor="middle" fill="#ddcd9e" font-family="Arial,Helvetica,sans-serif" font-size="4.8" font-weight="650">OPEN</text>
+<text x="101" y="391.2" text-anchor="middle" fill="#ddcd9e" font-family="Arial,Helvetica,sans-serif" font-size="4.8" font-weight="650">CLOSE</text>
+</g>
+<g data-key="VOLUME_DOWN"><use href="#rubber" transform="translate(130 401)"/>
+<g transform="translate(130 410)" fill="#daca98">
+<use href="#tri" transform="translate(0 0) rotate(90)"/>
+</g>
+</g>
+<text x="57.2" y="106.2" text-anchor="middle" fill="#29291f" font-family="Arial,Helvetica,sans-serif" font-size="5.8" font-weight="650" textLength="53" lengthAdjust="spacingAndGlyphs">SYSTEM POWER</text>
+<text x="100.6" y="106.2" text-anchor="middle" fill="#29291f" font-family="Arial,Helvetica,sans-serif" font-size="5.6" font-weight="650" textLength="24" lengthAdjust="spacingAndGlyphs">SOURCE</text>
+<text x="115.1" y="301.5" text-anchor="middle" fill="#ddcd9e" font-family="Arial,Helvetica,sans-serif" font-size="5.7" font-weight="650" textLength="38" lengthAdjust="spacingAndGlyphs">1—MODE—2</text>
+<text x="130" y="389.1" text-anchor="middle" fill="#ddcd9e" font-family="Arial,Helvetica,sans-serif" font-size="5.55" font-weight="650" textLength="24" lengthAdjust="spacingAndGlyphs">VOLUME</text>
+<text x="34" y="416.5" text-anchor="start" fill="#ddcd9e" font-family="Arial,Helvetica,sans-serif" font-size="6.5" font-weight="650" textLength="43" lengthAdjust="spacingAndGlyphs">RC8000PM</text>
+<text x="34" y="422.5" text-anchor="start" fill="#ddcd9e" font-family="Arial,Helvetica,sans-serif" font-size="4.4" font-weight="650" textLength="71" lengthAdjust="spacingAndGlyphs">SYSTEM REMOTE CONTROLLER</text>
+</svg>
