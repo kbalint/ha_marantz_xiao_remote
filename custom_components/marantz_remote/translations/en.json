@@ -1,6 +1,6 @@
 {
   "config": {
-    "step": {"user": {"title": "Marantz Remote", "description": "Enable the Marantz RC8000PM dashboard view for your ESPHome device."}},
+    "step": {"user": {"title": "Marantz XIAO Remote", "description": "Enable the Marantz RC8000PM dashboard view for your ESPHome device."}},
     "abort": {"already_configured": "Marantz Remote is already configured."}
   }
 }

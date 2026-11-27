@@ -9,7 +9,7 @@ esphome:
   name_add_mac_suffix: True
   project:
     name: "xiao.smart-ir-mate"
-    version: "2.1-marantz-remote"
+    version: "2.2-marantz-remote"
 
 esp32:
   board: seeed_xiao_esp32c3
@@ -63,12 +63,26 @@ logger:
 # Enable Home Assistant API
 api:
   actions:
+    - action: send_cd_key
+      variables:
+        command: int
+      then:
+        - if:
+            condition:
+              lambda: return command >= 0 && command <= 127;
+            then:
+              - remote_transmitter.transmit_rc5:
+                  address: 20
+                  command: !lambda return command;
+                  repeat:
+                    times: 4
+                    wait_time: 88ms
     - action: learn_remote_key
       variables:
         key_index: int
       then:
         - lambda: |-
-            if (key_index < 0 || key_index >= 44 || key_index == 39 || key_index == 43) return;
+            if (key_index < 0 || key_index >= 88) return;
             id(pending_remote_key) = key_index;
             id(pending_since) = millis();
             id(remote_feedback).publish_state("learning:" + std::to_string(key_index));
@@ -77,11 +91,14 @@ api:
         key_index: int
       then:
         - lambda: |-
-            if (key_index < 0 || key_index >= 44 || key_index == 39 || key_index == 43) return;
+            if (key_index < 0 || key_index >= 88) return;
             id(pending_remote_key) = -1;
-            const auto data = id(signal_nvs).load_from_nvs<long int>(100 + key_index);
+            auto data = id(signal_nvs).load_from_nvs<long int>(100 + key_index);
             if (data.empty()) { id(remote_feedback).publish_state("empty:" + std::to_string(key_index)); return; }
+            if (!data.empty() && data.back() < -10000) data.pop_back();
             auto tx = id(my_transmitter).transmit();
+            tx.set_send_times(4);
+            tx.set_send_wait(88000);
             auto *out = tx.get_data();
             out->set_carrier_frequency(36000);
             for (auto value : data) {
@@ -230,204 +247,324 @@ button:
       - remote_transmitter.transmit_rc5:
           address: 20
           command: 63
+          repeat:
+            times: 4
+            wait_time: 88ms
   - platform: template
     name: "Remote 0"
     on_press:
       - remote_transmitter.transmit_raw:
             code: [896, -853, 1792, -1749, 1792, -874, 874, -874, 874, -874, 874, -4437, 874, -874, 874, -1749, 896, -832, 1792, -874, 874, -874, 874, -874, 874, -874, 874, -874, 874, -874, 874, -1770, 896]
             carrier_frequency: 36kHz
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 1"
     on_press:
       - remote_transmitter.transmit_raw:
             code: [917, -853, 896, -832, 896, -832, 1792, -874, 874, -874, 874, -874, 874, -4437, 874, -874, 874, -1770, 896, -853, 1792, -874, 874, -874, 874, -874, 874, -896, 874, -896, 874, -1770, 1792]
             carrier_frequency: 36kHz
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 2"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 16
             command: 12
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 4"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 21
             command: 63
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 5"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 20
             command: 63
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 6"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 17
             command: 63
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 7"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 63
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 8"
     on_press:
       - remote_transmitter.transmit_raw:
             code: [896, -853, 1813, -1728, 1813, -853, 896, -853, 896, -853, 896, -4416, 896, -853, 896, -853, 896, -853, 896, -853, 896, -853, 874, -874, 896, -853, 896, -853, 896, -1728, 917, -832, 1813]
             carrier_frequency: 36kHz
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 9"
     on_press:
       - remote_transmitter.transmit_raw:
             code: [917, -832, 896, -832, 896, -832, 1813, -832, 896, -853, 896, -853, 896, -4416, 896, -853, 874, -874, 874, -874, 874, -874, 874, -874, 874, -874, 874, -874, 874, -874, 874, -1749, 896, -832, 917, -832, 896]
             carrier_frequency: 36kHz
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 10"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 18
             command: 63
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 12"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 1
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 13"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 2
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 14"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 3
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 16"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 4
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 17"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 5
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 18"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 6
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 20"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 7
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 21"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 8
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 22"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 9
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 24"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 33
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 25"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 0
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 26"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 32
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 27"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 41
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 28"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 15
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 29"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 58
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 30"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 11
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 31"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 11
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 33"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 53
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 35"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 16
             command: 13
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 36"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 50
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 38"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 52
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 41"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 48
+            repeat:
+              times: 4
+              wait_time: 88ms
   - platform: template
     name: "Remote 42"
     on_press:
       - remote_transmitter.transmit_rc5:
             address: 23
             command: 45
+            repeat:
+              times: 4
+              wait_time: 88ms
+  - platform: template
+    name: "Remote 39"
+    on_press:
+      - remote_transmitter.transmit_rc5:
+          address: 16
+          command: 16
+          repeat:
+            times: 4
+            wait_time: 88ms
+  - platform: template
+    name: "Remote 43"
+    on_press:
+      - remote_transmitter.transmit_rc5:
+          address: 16
+          command: 17
+          repeat:
+            times: 4
+            wait_time: 88ms
 # Signal selection dropdown list
 # Provides ten signals to choose from, and records the index
 select:
@@ -567,7 +704,9 @@ script:
       - remote_transmitter.transmit_raw:
           code: !lambda return id(send_data_vector);
           carrier_frequency: 38000Hz
-          repeat: 1
+          repeat:
+            times: 4
+            wait_time: 88ms
 
   # Used to indicate whether the signal can be sent
   # If there is a signal, turn on the switch

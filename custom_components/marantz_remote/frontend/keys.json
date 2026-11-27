@@ -269,7 +269,8 @@
     "name": "Hangerő fel",
     "x": 130,
     "y": 374,
-    "blocked": true
+    "blocked": true,
+    "entity": "remote_39"
   },
   {
     "key": "DIRECTION",
@@ -296,6 +297,7 @@
     "name": "Hangerő le",
     "x": 130,
     "y": 401,
-    "blocked": true
+    "blocked": true,
+    "entity": "remote_43"
   }
 ]

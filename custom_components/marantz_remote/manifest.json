@@ -1,12 +1,17 @@
 {
   "domain": "marantz_remote",
-  "name": "Marantz Remote",
-  "codeowners": ["@kbalint"],
+  "name": "Marantz XIAO Remote",
+  "codeowners": [
+    "@kbalint"
+  ],
   "config_flow": true,
-  "dependencies": ["http", "websocket_api"],
-  "documentation": "https://github.com/kbalint/ha_marantz_remote",
+  "dependencies": [
+    "http",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/kbalint/ha_marantz_xiao_remote",
   "integration_type": "service",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/kbalint/ha_marantz_remote/issues",
-  "version": "0.1.0"
+  "issue_tracker": "https://github.com/kbalint/ha_marantz_xiao_remote/issues",
+  "version": "0.2.0"
 }

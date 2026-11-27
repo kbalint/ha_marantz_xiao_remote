@@ -31,7 +31,7 @@ async def async_setup_entry(hass, entry):
     @websocket_api.websocket_command({
         vol.Required("type"): "marantz_remote/mark_learned",
         vol.Required("entity_id"): cv.entity_id,
-        vol.Required("key"): vol.All(int, vol.Range(min=0, max=43)),
+        vol.Required("key"): vol.All(int, vol.Range(min=0, max=87)),
     })
     @websocket_api.async_response
     async def mark_learned(hass, connection, msg):
